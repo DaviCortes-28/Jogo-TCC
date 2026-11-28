@@ -16,8 +16,6 @@
 		
 	//iniciando direcao do sprite
 	dir = "down"
-	
-window_set_fullscreen(true);
 
 // Se veio de uma porta, nasce na posição definida por ela
 if (variable_global_exists("spawn_x") && global.spawn_x != undefined) {
