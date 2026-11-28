@@ -6,10 +6,10 @@ tela = "menu";   // "menu" ou "creditos"
 
 // Troque pelos seus dados reais
 creditos = [
-    "Desenvolvido por: SEU NOME",
-    "Orientador(a): NOME",
-    "IF - Curso Técnico em Informática",
+    "Desenvolvido por: Davi Pedro, Alice Cardoso, Davi Augusto e Estevão",
+    "Orientador: Guilherme Godoy",
+    "IFF - Curso Técnico em Informática",
     "",
-    "Tileset: NOME DO AUTOR (itch.io)",
-    "Música: NOME DA FAIXA - AUTOR"
+    "Tileset: LimeZu (itch.io)",
+    "Música: Bleyko e Aphex twin - Orban Eq Trx 4"
 ];

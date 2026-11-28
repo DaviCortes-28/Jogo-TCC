@@ -25,4 +25,4 @@ if (variable_global_exists("spawn_x") && global.spawn_x != undefined) {
     global.spawn_y = undefined;
 }
 
-
+passo_timer = 0;

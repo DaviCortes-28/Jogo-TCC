@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"aud_trilha",
+  "%Name":"mus_jogo",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":44.48653,
+  "duration":95.013336,
   "exportDir":"",
-  "name":"aud_trilha",
+  "name":"mus_jogo",
   "parent":{
     "name":"Audio Group",
     "path":"folders/Audio Group.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"aud_trilha.mp3",
+  "soundFile":"mus_jogo.ogg",
   "volume":1.0,
 }

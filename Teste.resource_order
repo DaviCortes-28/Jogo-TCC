@@ -11,6 +11,7 @@
   ],
   "ResourceOrderSettings":[
     {"name":"Note1","order":5,"path":"notes/Note1/Note1.yy",},
+    {"name":"obj_audio","order":10,"path":"objects/obj_audio/obj_audio.yy",},
     {"name":"obj_camera","order":6,"path":"objects/obj_camera/obj_camera.yy",},
     {"name":"obj_crackudo","order":2,"path":"objects/obj_crackudo/obj_crackudo.yy",},
     {"name":"obj_dialogue","order":1,"path":"objects/obj_dialogue/obj_dialogue.yy",},
@@ -21,6 +22,10 @@
     {"name":"obj_wall","order":7,"path":"objects/obj_wall/obj_wall.yy",},
     {"name":"Room_Menu","order":2,"path":"rooms/Room_Menu/Room_Menu.yy",},
     {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
+    {"name":"mus_jogo","order":2,"path":"sounds/mus_jogo/mus_jogo.yy",},
+    {"name":"snd_passo1","order":3,"path":"sounds/snd_passo1/snd_passo1.yy",},
+    {"name":"snd_passo2","order":4,"path":"sounds/snd_passo2/snd_passo2.yy",},
+    {"name":"snd_passo3","order":5,"path":"sounds/snd_passo3/snd_passo3.yy",},
     {"name":"colisao","order":4,"path":"sprites/colisao/colisao.yy",},
     {"name":"spr_door","order":5,"path":"sprites/spr_door/spr_door.yy",},
     {"name":"spr_InitialRoom","order":1,"path":"sprites/spr_InitialRoom/spr_InitialRoom.yy",},
