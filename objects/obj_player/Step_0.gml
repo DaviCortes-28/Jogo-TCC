@@ -9,6 +9,12 @@ left  = (keyboard_check(ord("A")));
 velv  = (down - up) * vel;
 velh  = (right - left) * vel;
 
+//trava o movimento durante o diálogo
+if (!pode_mover) {
+    velh = 0;
+    velv = 0;
+}
+
 // Atualizar direção
 if (velh > 0) dir = "right";
 if (velh < 0) dir = "left";
@@ -47,16 +53,17 @@ if (velh == 0 && velv == 0) {
 npc_mais_proximo = noone;
 dist_menor = 16;
 
+// MUDOU: trava contra reabrir o diálogo
 if (keyboard_check_pressed(ord("E")) && !obj_dialogue.dialogo_ativo && obj_dialogue.cooldown <= 0) {
 
-    with (obj_crackudo) {
+    // MUDOU: procura em todos os filhos do pai
+    with (obj_npc_parent) {
         var d = distance_to_object(other);
         if (d < other.dist_menor) {
             other.npc_mais_proximo = id;
             other.dist_menor = d;
         }
     }
-	  show_debug_message("npc_mais_proximo: " + string(npc_mais_proximo) + " | dist_menor: " + string(dist_menor));
 
     if (npc_mais_proximo != noone) {
         var frases_npc = npc_mais_proximo.minhas_frases;
@@ -69,7 +76,7 @@ if (keyboard_check_pressed(ord("E")) && !obj_dialogue.dialogo_ativo && obj_dialo
             char_atual = 0;
             dialogo_ativo = true;
             obj_player.pode_mover = false;
-			npc_instancia = other.npc_mais_proximo;
+            npc_instancia = other.npc_mais_proximo;
         }
     }
 }
