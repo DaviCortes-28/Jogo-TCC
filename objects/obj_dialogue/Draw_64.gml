@@ -12,4 +12,5 @@ draw_text_ext_transformed(_gui_w * 0.05, _gui_h * 0.12, frases[frase_atual], -1,
 
 draw_set_color(c_dkgray);
 draw_text_transformed(_gui_w * 0.9, _gui_h * 0.9, "[E]", escala_texto, escala_texto, 0);
+
 }

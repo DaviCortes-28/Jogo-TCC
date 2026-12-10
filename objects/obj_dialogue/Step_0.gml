@@ -31,11 +31,13 @@ if (dialogo_ativo) {
                     instance_create_layer(_npc.x, _npc.y, "Instances", obj_explosao);
                     with (_npc) instance_destroy();
                 }
-                else if (_npc.minigame != noone) {
-                    global.curso_atual = _npc.curso;
-                    global.volta_room = room;
-                    room_goto(_npc.minigame);
-                }
+					else if (_npc.minigame != noone) {
+						 global.curso_atual = _npc.curso;
+						 global.volta_room = room;
+						 global.volta_x = obj_player.x;
+						 global.volta_y = obj_player.y;
+						 room_goto(_npc.minigame);
+					}
             }
             npc_instancia = noone;
         }

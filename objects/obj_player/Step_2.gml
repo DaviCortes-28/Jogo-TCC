@@ -17,7 +17,7 @@ if (x != _x_antes || y != _y_antes) {
     if (passo_timer <= 0) {
         var _snd = audio_play_sound(choose(snd_passo1, snd_passo2, snd_passo3), 1, false);
         audio_sound_pitch(_snd, random_range(0.9, 1.1));   // varia o tom
-        audio_sound_gain(_snd, 0.4, 0);
+        audio_sound_gain(_snd, 0.1, 0);
         passo_timer = 18;   // frames entre um passo e outro
     }
 } else {

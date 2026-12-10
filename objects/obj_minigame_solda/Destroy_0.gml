@@ -1,0 +1,1 @@
+obwindow_set_cursor(cr_default);   // devolve o mouse ao sair do minigame

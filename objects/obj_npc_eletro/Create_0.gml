@@ -9,5 +9,8 @@ minhas_frases = [
     "O técnico em Eletrotécnica trabalha\nem indústrias e em empresas de energia.",
     "Vamos testar seus conhecimentos?"
 ];
+
+minigame = Room_Minigame_Eletro;
+
 image_xscale = 1.25;
 image_yscale = 1.25;
