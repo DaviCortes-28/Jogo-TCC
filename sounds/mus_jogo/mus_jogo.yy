@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":95.013336,
+  "duration":37.616325,
   "exportDir":"",
   "name":"mus_jogo",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mus_jogo.ogg",
+  "soundFile":"mus_jogo.mp3",
   "volume":1.0,
 }

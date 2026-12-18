@@ -4,8 +4,6 @@ down  = (keyboard_check(ord("S")));
 right = (keyboard_check(ord("D")));
 left  = (keyboard_check(ord("A")));
 
-//agora tem que adicionar os inputs na velocidade la do criar
-
 velv  = (down - up) * vel;
 velh  = (right - left) * vel;
 

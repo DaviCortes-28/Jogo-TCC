@@ -14,7 +14,7 @@ if (tela == "menu") {
     // título flutuando de leve
     var _oscila = sin(current_time / 400) * 4 * _s;
     draw_set_color(c_yellow);
-    draw_text_transformed(_w / 2, _h * 0.25 + _oscila, "NOME DO JOGO", _s * 2, _s * 2, 0);
+    draw_text_transformed(_w / 2, _h * 0.25 + _oscila, "IFFVocation", _s * 2, _s * 2, 0);
 
     // opções
     var _txt;

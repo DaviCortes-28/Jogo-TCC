@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":44.48653,
+  "duration":51.748573,
   "exportDir":"",
   "name":"mus_menu",
   "parent":{

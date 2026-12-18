@@ -17,5 +17,5 @@ creditos = [
     "IFF - Curso Técnico em Informática",
     "",
     "Tileset: LimeZu (itch.io)",
-    "Música: Bleyko e Aphex twin - Orban Eq Trx 4"
+    "Música: Bleyko"
 ];
