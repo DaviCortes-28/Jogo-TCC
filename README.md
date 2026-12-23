@@ -84,8 +84,6 @@ O projeto usa [versionamento semântico](https://semver.org/lang/pt-BR/) (`MAJOR
 
 ## Créditos
 
-Preencha esta tabela com os mesmos dados da tela de Créditos do jogo. Recursos com licença CC-BY exigem citar autor, título, licença e link.
-
 | Recurso | Autor | Licença | Link |
 |---|---|---|---|
 | Tileset e sprites (cenários e professores) | LimeZu - Modern Interiors | CC0 | https://limezu.itch.io/moderninteriors/devlog/244045/free-version-overview-18042021-update |
